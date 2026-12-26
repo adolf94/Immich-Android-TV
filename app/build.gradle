@@ -16,7 +16,7 @@ plugins {
 android {
     compileSdk = 37
     defaultConfig {
-        applicationId "nl.giejay.android.tv.immich"
+        applicationId "com.adolfrey.immichtv"
         minSdkVersion 24
         targetSdkVersion 37
         versionCode 163

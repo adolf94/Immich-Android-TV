@@ -12,7 +12,7 @@ Active slice-by-slice implementation roadmap ("implement next phase"): [docs/arc
 
 | Path | What lives there |
 |------|------------------|
-| `app/` | The Android TV app (`nl.giejay.android.tv.immich`), one package per feature: `album`, `assets`, `people`, `timeline`, `screensaver`, `settings`, `home`, … |
+| `app/` | The Android TV app (`com.adolfrey.immichtv`; Kotlin namespace remains `nl.giejay.android.tv.immich`), one package per feature: `album`, `assets`, `people`, `timeline`, `screensaver`, `settings`, `home`, … |
 | `app/.../api` | Retrofit client and models for the Immich server API. |
 | `app/.../shared/prefs` | Typed preferences: `Pref` hierarchy, `PrefScreen`/`PrefCategory` trees, `PreferenceManager`. |
 | `mediaslider/` | Slideshow/viewer library module: pager, ExoPlayer, and the plugin system (`plugin/`). Must not depend on `app`. |
